@@ -144,7 +144,7 @@ Angels Grace Hospice / AccentCare     Volunteer · cello for patients in a memor
 | `dothatshit!` | Playboi Carti |
 | `dothatshit!` | Playboi Carti |
 
-<sub>Top artists this month — `Baby Keem` · `Travis Scott` · `21 Savage` · `Young Thug` · `Don Toliver`</sub>
+<sub>Top artists this month — `Baby Keem` · `Travis Scott` · `Young Thug` · `21 Savage` · `Don Toliver`</sub>
 
 <sub><i>Auto-updated from Last.fm. Scrobbled from Spotify, so it lags a track behind.</i></sub>
 
