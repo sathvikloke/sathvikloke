@@ -130,21 +130,21 @@ Angels Grace Hospice / AccentCare     Volunteer · cello for patients in a memor
 
 <div align="center">
 
-### `♫ last played`
+### `♫ now playing`
 
-**TIL FURTHER NOTICE (feat. James Blake & 21 Savage)** — Travis Scott
+**Holy Smokes (feat. Lil Uzi Vert)** — Trippie Redd
 
 </div>
 
 | recent | artist |
 |---|---|
+| `Holy Smokes (feat. Lil Uzi Vert)` | Trippie Redd |
+| `PARTY WITH THE BOYS` | Don Toliver |
+| `PARTY WITH THE BOYS` | Don Toliver |
+| `HOUSTONFORNICATION` | Travis Scott |
 | `TIL FURTHER NOTICE (feat. James Blake & 21 Savage)` | Travis Scott |
-| `Place` | Playboi Carti |
-| `GANG GANG` | JACKBOYS |
-| `Not PLaying` | Playboi Carti |
-| `WE NEED ALL DA VIBES (with Young Thug & Ty Dolla $ign)` | Playboi Carti |
 
-<sub>Top artists this month — `Baby Keem` · `Travis Scott` · `Young Thug` · `Don Toliver` · `21 Savage`</sub>
+<sub>Top artists this month — `Baby Keem` · `Travis Scott` · `Young Thug` · `Don Toliver` · `Playboi Carti`</sub>
 
 <sub><i>Auto-updated from Last.fm. Scrobbled from Spotify, so it lags a track behind.</i></sub>
 
