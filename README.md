@@ -132,19 +132,19 @@ Angels Grace Hospice / AccentCare     Volunteer · cello for patients in a memor
 
 ### `♫ last played`
 
-**Place** — Playboi Carti
+**TIL FURTHER NOTICE (feat. James Blake & 21 Savage)** — Travis Scott
 
 </div>
 
 | recent | artist |
 |---|---|
+| `TIL FURTHER NOTICE (feat. James Blake & 21 Savage)` | Travis Scott |
 | `Place` | Playboi Carti |
 | `GANG GANG` | JACKBOYS |
 | `Not PLaying` | Playboi Carti |
 | `WE NEED ALL DA VIBES (with Young Thug & Ty Dolla $ign)` | Playboi Carti |
-| `Bubbly (with Drake & Travis Scott)` | Young Thug |
 
-<sub>Top artists this month — `Baby Keem` · `Young Thug` · `Travis Scott` · `Don Toliver` · `21 Savage`</sub>
+<sub>Top artists this month — `Baby Keem` · `Travis Scott` · `Young Thug` · `Don Toliver` · `21 Savage`</sub>
 
 <sub><i>Auto-updated from Last.fm. Scrobbled from Spotify, so it lags a track behind.</i></sub>
 
