@@ -132,19 +132,19 @@ Angels Grace Hospice / AccentCare     Volunteer · cello for patients in a memor
 
 ### `♫ last played`
 
-**Surf (feat. Gunna)** — Young Thug
+**Place** — Playboi Carti
 
 </div>
 
 | recent | artist |
 |---|---|
-| `Surf (feat. Gunna)` | Young Thug |
-| `dothatshit!` | Playboi Carti |
-| `dothatshit!` | Playboi Carti |
-| `dothatshit!` | Playboi Carti |
-| `dothatshit!` | Playboi Carti |
+| `Place` | Playboi Carti |
+| `GANG GANG` | JACKBOYS |
+| `Not PLaying` | Playboi Carti |
+| `WE NEED ALL DA VIBES (with Young Thug & Ty Dolla $ign)` | Playboi Carti |
+| `Bubbly (with Drake & Travis Scott)` | Young Thug |
 
-<sub>Top artists this month — `Baby Keem` · `Travis Scott` · `Young Thug` · `21 Savage` · `Don Toliver`</sub>
+<sub>Top artists this month — `Baby Keem` · `Young Thug` · `Travis Scott` · `Don Toliver` · `21 Savage`</sub>
 
 <sub><i>Auto-updated from Last.fm. Scrobbled from Spotify, so it lags a track behind.</i></sub>
 
