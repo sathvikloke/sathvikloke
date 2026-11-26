@@ -130,7 +130,7 @@ Angels Grace Hospice / AccentCare     Volunteer · cello for patients in a memor
 
 <div align="center">
 
-### `♫ now playing`
+### `♫ last played`
 
 **Holy Smokes (feat. Lil Uzi Vert)** — Trippie Redd
 
@@ -139,10 +139,10 @@ Angels Grace Hospice / AccentCare     Volunteer · cello for patients in a memor
 | recent | artist |
 |---|---|
 | `Holy Smokes (feat. Lil Uzi Vert)` | Trippie Redd |
-| `PARTY WITH THE BOYS` | Don Toliver |
-| `PARTY WITH THE BOYS` | Don Toliver |
-| `HOUSTONFORNICATION` | Travis Scott |
-| `TIL FURTHER NOTICE (feat. James Blake & 21 Savage)` | Travis Scott |
+| `Holy Smokes (feat. Lil Uzi Vert)` | Trippie Redd |
+| `Dolly (with Lil Uzi Vert)` | Lil Tecca |
+| `Dolly (with Lil Uzi Vert)` | Lil Tecca |
+| `Dolly (with Lil Uzi Vert)` | Lil Tecca |
 
 <sub>Top artists this month — `Baby Keem` · `Travis Scott` · `Young Thug` · `Don Toliver` · `Playboi Carti`</sub>
 
