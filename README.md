@@ -139,10 +139,10 @@ Angels Grace Hospice / AccentCare     Volunteer · cello for patients in a memor
 | recent | artist |
 |---|---|
 | `Young Black & Rich` | Melly Mike |
+| `Young Black & Rich` | Melly Mike |
 | `Holy Smokes (feat. Lil Uzi Vert)` | Trippie Redd |
 | `Holy Smokes (feat. Lil Uzi Vert)` | Trippie Redd |
 | `Dolly (with Lil Uzi Vert)` | Lil Tecca |
-| `Holy Smokes (feat. Lil Uzi Vert)` | Trippie Redd |
 
 <sub>Top artists this month — `Baby Keem` · `Travis Scott` · `Don Toliver` · `Young Thug` · `Playboi Carti`</sub>
 
