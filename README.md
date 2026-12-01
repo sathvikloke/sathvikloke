@@ -132,19 +132,19 @@ Angels Grace Hospice / AccentCare     Volunteer · cello for patients in a memor
 
 ### `♫ last played`
 
-**Young Black & Rich** — Melly Mike
+**Holy Smokes (feat. Lil Uzi Vert)** — Trippie Redd
 
 </div>
 
 | recent | artist |
 |---|---|
-| `Young Black & Rich` | Melly Mike |
-| `Young Black & Rich` | Melly Mike |
 | `Holy Smokes (feat. Lil Uzi Vert)` | Trippie Redd |
 | `Holy Smokes (feat. Lil Uzi Vert)` | Trippie Redd |
-| `Dolly (with Lil Uzi Vert)` | Lil Tecca |
+| `Holy Smokes (feat. Lil Uzi Vert)` | Trippie Redd |
+| `Count Me Out` | Kendrick Lamar |
+| `Young Black & Rich` | Melly Mike |
 
-<sub>Top artists this month — `Baby Keem` · `Travis Scott` · `Don Toliver` · `Young Thug` · `Playboi Carti`</sub>
+<sub>Top artists this month — `Baby Keem` · `Travis Scott` · `Don Toliver` · `Young Thug` · `Trippie Redd`</sub>
 
 <sub><i>Auto-updated from Last.fm. Scrobbled from Spotify, so it lags a track behind.</i></sub>
 
